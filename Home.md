@@ -1,0 +1,1 @@
+All relevant information about the classes and methods provided by this library can be found in [my JavaDoc](https://nasengolem7442.github.io/javaUtils/).
